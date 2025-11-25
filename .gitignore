@@ -1,0 +1,51 @@
+/.idea/
+## Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.suo
+*.sln.docstates
+
+## User-specific files
+*.user
+*.userosscache
+*.userprefs
+*.vsp
+*.vspx
+
+## Temporary files
+*.[Tt]mp
+*.[Tt]emp
+Thumbs.db
+[Dd]esktop.ini
+
+## Rider / JetBrains IDE files
+.idea/
+*.sln.iml
+
+## Visual Studio Cache files (Newer versions use .vs folder)
+.vs/
+
+## NuGet packages
+# Packages folder can generally be ignored if Package Restore is used
+[Pp]ackages/
+# Except explicitly used build packages which may be in the Packages folder
+!/packages/build/
+
+## Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+## Project files
+*.log
+*.ncb
+*.aps
+*.opensdf
+*.sdf
+*.cachefile
+*.pidb
+*.log
+*.vspscc
+*.vssscc

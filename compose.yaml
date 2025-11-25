@@ -1,0 +1,7 @@
+﻿services:
+  website:
+    image: website
+    build:
+      context: .
+      dockerfile: WebSite/Dockerfile
+
